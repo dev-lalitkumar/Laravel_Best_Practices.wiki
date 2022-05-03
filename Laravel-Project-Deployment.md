@@ -21,7 +21,8 @@ $app = require_once __DIR__.'/../bootstrap/app.php';
  g) update your **.env** file   
 DATABASE_NAME =   
 DATABASE_USER =   
-DATABASE_PASS =      
+DATABASE_PASS =     
+ 
  h) connect ssh & run the following commands  
 ```
 $ composer install
